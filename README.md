@@ -1,5 +1,7 @@
 # EOSC ENTRUST interview 2025-09-09
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/eosc_entrust_interview_20250909/).
+
 - EOSC ENTRUST interview by three people and me
 - 2025-09-09
 - Interviewed: Richel Bilderbeek
